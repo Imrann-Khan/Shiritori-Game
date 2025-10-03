@@ -1,4 +1,4 @@
-# Shiritori Game 🎮
+# Shiritori Game 
 
 A modern, interactive implementation of the classic Japanese word game Shiritori built with React and Vite.
 
@@ -22,17 +22,6 @@ Shiritori is a Japanese word game where players take turns saying words that beg
 - **Word History**: Track all words played during the game
 - **Turn-based Gameplay**: Alternating turns between players
 - **Responsive Design**: Built with Tailwind CSS for a modern UI
-
-## 🛠️ Technologies Used
-
-- **Frontend Framework**: React 19.1.1
-- **Build Tool**: Vite 7.1.7
-- **Styling**: Tailwind CSS 4.1.14
-- **Routing**: React Router 7.9.3
-- **Language**: JavaScript (ES6+)
-- **API**: Dictionary API for word validation
-
-## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -77,31 +66,6 @@ npm run dev
 7. **Validation**: All words are checked against a dictionary API
 8. **Win Condition**: The player with the higher score wins!
 
-## 📁 Project Structure
-
-```
-shiritori-game/
-├── public/
-│   └── vite.svg
-├── src/
-│   ├── components/
-│   │   ├── PlayerCard.jsx    # Main player interface component
-│   │   └── UserCard.jsx      # Player name display component
-│   ├── Home/
-│   │   └── Home.jsx          # Main game container
-│   ├── assets/
-│   │   └── react.svg
-│   ├── App.jsx               # Root component
-│   ├── App.css               # Global styles
-│   ├── index.css             # Base styles
-│   └── main.jsx              # Entry point
-├── eslint.config.js          # ESLint configuration
-├── index.html                # HTML template
-├── package.json              # Dependencies and scripts
-├── vite.config.js            # Vite configuration
-└── README.md                 # Project documentation
-```
-
 ## 🎨 UI Components
 
 ### PlayerCard
@@ -127,18 +91,6 @@ The game uses the [Dictionary API](https://dictionaryapi.dev/) to validate words
   - 200: Word is valid and accepted
   - 404: Word not found, player must try again
 
-## 🔧 Configuration
-
-### Vite Configuration
-The project uses Vite for fast development and building. Configuration can be found in `vite.config.js`.
-
-### Tailwind CSS
-Styling is handled by Tailwind CSS with configuration in the main CSS files.
-
-### ESLint
-Code quality is maintained using ESLint with React-specific rules.
-
-## 🚀 Deployment
 
 To deploy the application:
 
@@ -146,44 +98,8 @@ To deploy the application:
 ```bash
 npm run build
 ```
+2. Run this project:
+```bash
+npm run dev
+```
 
-2. The built files will be in the `dist` directory, ready for deployment to any static hosting service like:
-   - Vercel
-   - Netlify
-   - GitHub Pages
-   - Firebase Hosting
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📝 Future Enhancements
-
-- [ ] Add difficulty levels
-- [ ] Implement word categories/themes
-- [ ] Add multiplayer support for more than 2 players
-- [ ] Include sound effects and animations
-- [ ] Add game statistics and history
-- [ ] Implement user accounts and leaderboards
-- [ ] Add mobile app version
-- [ ] Support for multiple languages
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
-
-Created with ❤️ by [Your Name]
-
-## 🐛 Bug Reports
-
-If you find any bugs or have suggestions for improvements, please create an issue on GitHub.
-
----
-
-**Enjoy playing Shiritori! 🎉**
